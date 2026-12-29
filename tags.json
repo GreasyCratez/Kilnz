@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "id": "kilnz",
+  "kind": "effect",
+  "style": "distortion",
+  "family": "Drive",
+  "tags": [
+    "saturation",
+    "filter",
+    "multi-fx",
+    "compressor",
+    "delay",
+    "reverb",
+    "circuit-bent"
+  ],
+  "clap": [
+    "audio-effect",
+    "distortion",
+    "filter",
+    "multi-effects",
+    "stereo"
+  ],
+  "vst3": "Fx|Distortion|Filter"
+}
